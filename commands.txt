@@ -1,0 +1,6 @@
+python -c "import sys; sys.path.insert(0,'.'); from src import data, features; 
+df=features.add_engineered_features(data.get_clean_frame()); eng=[c for c in 
+df.columns if c.startswith('eng_')]; print('Eklenen muhendislik ozelligi 
+sayisi:', len(eng)); 
+print(df[['eng_pay_max','eng_n_delayed','eng_repeated_delay']].head().to_string(
+))"
