@@ -1,0 +1,5 @@
+model,roc_auc,pr_auc,brier_uncalibrated,brier_platt,brier_isotonic,best_brier
+Gradient Boosting,0.7713,0.5503,0.1792,0.1368,0.1372,0.1368
+Random Forest,0.7722,0.5487,0.1630,0.1369,0.1373,0.1369
+MLP,0.7655,0.5325,0.1389,0.1386,0.1381,0.1381
+Logistic Regression,0.7179,0.5027,0.2055,0.1458,0.1431,0.1431

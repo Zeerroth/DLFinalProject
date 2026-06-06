@@ -1,0 +1,47 @@
+{
+  "key": "mlp__base",
+  "model": "mlp",
+  "model_display": "MLP",
+  "feature_set": "base",
+  "feature_set_display": "Base",
+  "backend": null,
+  "best_params": {
+    "hidden_layer_sizes": [
+      128,
+      64
+    ],
+    "alpha": 0.0001
+  },
+  "val_ap": 0.5507561141578877,
+  "fit_seconds": 20.11,
+  "val_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.8189554480226932,
+    "precision": 0.6550836550836551,
+    "recall": 0.3838612368024133,
+    "f1": 0.4840703756538279,
+    "roc_auc": 0.775438066641006,
+    "pr_auc": 0.5507561141578877,
+    "brier": 0.13568151057723962,
+    "tn": 4399,
+    "fp": 268,
+    "fn": 817,
+    "tp": 509,
+    "n": 5993
+  },
+  "test_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.8132821625229434,
+    "precision": 0.6279357231149567,
+    "recall": 0.38310708898944196,
+    "f1": 0.47587822014051523,
+    "roc_auc": 0.7654715031667099,
+    "pr_auc": 0.532545392688229,
+    "brier": 0.1388646279339331,
+    "tn": 4366,
+    "fp": 301,
+    "fn": 818,
+    "tp": 508,
+    "n": 5993
+  }
+}

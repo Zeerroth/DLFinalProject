@@ -1,0 +1,43 @@
+{
+  "key": "tabnet__base",
+  "model": "tabnet",
+  "model_display": "TabNet",
+  "feature_set": "base",
+  "feature_set_display": "Base",
+  "backend": "pytorch-tabnet",
+  "best_params": {
+    "n_d": 16,
+    "n_steps": 4
+  },
+  "fit_seconds": 201.6,
+  "val_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.7787418655097614,
+    "precision": 0.5,
+    "recall": 0.5776772247360482,
+    "f1": 0.5360391882435269,
+    "roc_auc": 0.7806625641801281,
+    "pr_auc": 0.5477566061717853,
+    "brier": 0.17472322958005113,
+    "tn": 3901,
+    "fp": 766,
+    "fn": 560,
+    "tp": 766,
+    "n": 5993
+  },
+  "test_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.7680627398631737,
+    "precision": 0.47946084724005134,
+    "recall": 0.5633484162895928,
+    "f1": 0.5180305131761442,
+    "roc_auc": 0.7633802659861724,
+    "pr_auc": 0.5239259574884098,
+    "brier": 0.18055752090720187,
+    "tn": 3856,
+    "fp": 811,
+    "fn": 579,
+    "tp": 747,
+    "n": 5993
+  }
+}

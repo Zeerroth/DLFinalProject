@@ -1,0 +1,44 @@
+{
+  "key": "rf__base",
+  "model": "rf",
+  "model_display": "Random Forest",
+  "feature_set": "base",
+  "feature_set_display": "Base",
+  "backend": null,
+  "best_params": {
+    "max_depth": 12,
+    "min_samples_leaf": 5
+  },
+  "val_ap": 0.5626926143387486,
+  "fit_seconds": 29.06,
+  "val_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.7955948606707826,
+    "precision": 0.5372144436256449,
+    "recall": 0.5497737556561086,
+    "f1": 0.543421543048826,
+    "roc_auc": 0.7829690413192852,
+    "pr_auc": 0.5626926143387486,
+    "brier": 0.159906398699621,
+    "tn": 4039,
+    "fp": 628,
+    "fn": 597,
+    "tp": 729,
+    "n": 5993
+  },
+  "test_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.7887535458034374,
+    "precision": 0.5221565731166913,
+    "recall": 0.5331825037707391,
+    "f1": 0.5276119402985074,
+    "roc_auc": 0.7721833702246866,
+    "pr_auc": 0.5486997532231391,
+    "brier": 0.16302941777591667,
+    "tn": 4020,
+    "fp": 647,
+    "fn": 619,
+    "tp": 707,
+    "n": 5993
+  }
+}

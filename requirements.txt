@@ -1,0 +1,18 @@
+# Pinned to the versions used to produce the reported results.
+# IMPORTANT: keep numpy < 2 — pandas 1.5.3 is built against numpy 1.x and the
+# 2.x ABI breaks it ("numpy.dtype size changed").
+numpy==1.26.4
+pandas==1.5.3
+scipy>=1.10
+scikit-learn==1.7.0
+matplotlib>=3.7
+seaborn>=0.12
+xgboost>=2.0
+lightgbm>=4.0
+torch>=2.1          # CPU build is sufficient (TabNet extension)
+pytorch-tabnet>=4.1
+shap>=0.44
+openpyxl>=3.1
+xlrd>=2.0           # reading the raw .xls
+jupytext>=1.16
+nbconvert>=7.0

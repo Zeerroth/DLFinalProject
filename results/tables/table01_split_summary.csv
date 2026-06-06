@@ -1,0 +1,5 @@
+split,n_observations,n_default,default_rate,n_non_default,non_default_rate
+train,17979,3978,0.2213,14001,0.7787
+val,5993,1326,0.2213,4667,0.7787
+test,5993,1326,0.2213,4667,0.7787
+all,29965,6630,0.2213,23335,0.7787

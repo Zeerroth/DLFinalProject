@@ -1,0 +1,44 @@
+{
+  "key": "gbm__eng",
+  "model": "gbm",
+  "model_display": "Gradient Boosting",
+  "feature_set": "eng",
+  "feature_set_display": "Base+Engineered",
+  "backend": "XGBoost",
+  "best_params": {
+    "max_depth": 3,
+    "learning_rate": 0.05
+  },
+  "val_ap": 0.5663883042009382,
+  "fit_seconds": 14.81,
+  "val_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.7605539796429167,
+    "precision": 0.4698060941828255,
+    "recall": 0.6395173453996983,
+    "f1": 0.5416799744490578,
+    "roc_auc": 0.789681231560383,
+    "pr_auc": 0.5663883042009382,
+    "brier": 0.1727712278598752,
+    "tn": 3710,
+    "fp": 957,
+    "fn": 478,
+    "tp": 848,
+    "n": 5993
+  },
+  "test_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.750041715334557,
+    "precision": 0.453813104189044,
+    "recall": 0.6372549019607843,
+    "f1": 0.5301129234629862,
+    "roc_auc": 0.7770199672227679,
+    "pr_auc": 0.5597012320212638,
+    "brier": 0.1778375089648402,
+    "tn": 3650,
+    "fp": 1017,
+    "fn": 481,
+    "tp": 845,
+    "n": 5993
+  }
+}

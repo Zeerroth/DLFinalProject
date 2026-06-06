@@ -1,0 +1,38 @@
+{
+  "boosting_backend": "XGBoost",
+  "best_pr_auc": {
+    "model": "Gradient Boosting",
+    "pr_auc": 0.5597
+  },
+  "best_roc_auc": {
+    "model": "Gradient Boosting",
+    "roc_auc": 0.7770199672227679
+  },
+  "lowest_cost_5to1": {
+    "model": "Gradient Boosting",
+    "test_expected_cost": 0.5685
+  },
+  "best_calibration": {
+    "model": "Gradient Boosting",
+    "best_brier": 0.1368
+  },
+  "largest_threshold_cost_reduction": {
+    "model": "MLP",
+    "reduction_pct": 21.0,
+    "opt_threshold": 0.16
+  },
+  "engineered_pr_auc_gain": {
+    "Gradient Boosting": 0.0094,
+    "Logistic Regression": 0.01,
+    "MLP": -0.0027,
+    "Random Forest": 0.0031
+  },
+  "lens_winners": {
+    "accuracy": "MLP",
+    "pr_auc": "Gradient Boosting",
+    "expected_cost_5to1": "Gradient Boosting",
+    "brier_uncalibrated": "MLP",
+    "brier_calibrated": "Gradient Boosting"
+  },
+  "ranking_changes_across_lenses": true
+}

@@ -1,0 +1,43 @@
+{
+  "key": "logreg__eng",
+  "model": "logreg",
+  "model_display": "Logistic Regression",
+  "feature_set": "eng",
+  "feature_set_display": "Base+Engineered",
+  "backend": null,
+  "best_params": {
+    "C": 0.05
+  },
+  "val_ap": 0.5172474573443577,
+  "fit_seconds": 0.69,
+  "val_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.7517103287168363,
+    "precision": 0.45464725643896975,
+    "recall": 0.6123680241327301,
+    "f1": 0.5218508997429306,
+    "roc_auc": 0.7660357001002837,
+    "pr_auc": 0.5172474573443577,
+    "brier": 0.18995875339954546,
+    "tn": 3693,
+    "fp": 974,
+    "fn": 514,
+    "tp": 812,
+    "n": 5993
+  },
+  "test_metrics": {
+    "threshold": 0.5,
+    "accuracy": 0.7490405473051894,
+    "precision": 0.4499437570303712,
+    "recall": 0.6033182503770739,
+    "f1": 0.5154639175257731,
+    "roc_auc": 0.7554245478910524,
+    "pr_auc": 0.5127506612836304,
+    "brier": 0.1915769588453408,
+    "tn": 3689,
+    "fp": 978,
+    "fn": 526,
+    "tp": 800,
+    "n": 5993
+  }
+}
